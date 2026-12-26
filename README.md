@@ -32,7 +32,7 @@
 </p>
 
 ## 📈 Contribution Timeline
-![Skyler-Luo's Contribution Timeline](https://github-readme-activity-graph.vercel.app/graph?username=Skyler-Luo&theme=dracula)
+![Skyler-Luo's Contribution Timeline](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Skyler-Luo&theme=dracula)
 
 ## 🐍 Snake Game Contribution Graph
 <picture>
