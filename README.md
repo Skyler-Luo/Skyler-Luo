@@ -76,7 +76,7 @@ I spend my free time gaming, reading and listening to music. If the teal twin ta
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Skyler-Luo/Skyler-Luo/output/quote-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Skyler-Luo/Skyler-Luo/output/quote-light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/Skyler-Luo/Skyler-Luo/output/quote-light.svg" alt="Daily quote in English and Chinese">
+  <img width="100%" src="https://raw.githubusercontent.com/Skyler-Luo/Skyler-Luo/output/quote-light.svg" alt="Rotating quotes in English and Chinese">
 </picture>
 
 ![Hatsune Miku waving goodbye at sunset by the harbor](assets/harbor.webp)

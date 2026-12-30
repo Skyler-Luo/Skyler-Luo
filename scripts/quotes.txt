@@ -1,0 +1,100 @@
+Readability counts.|可读性很重要。|Tim Peters
+Learn from the past to discover the new.|温故而知新。|《论语》
+Simple is better than complex.|简单胜于复杂。|Tim Peters
+A thousand miles begin with one step.|千里之行，始于足下。|《道德经》
+Explicit is better than implicit.|清晰明示，胜过含蓄暗示。|Tim Peters
+A stream grows into a sea, drop by drop.|不积小流，无以成江海。|《荀子》
+Now is better than never.|现在动手，胜过永远不做。|Tim Peters
+Climb higher to see farther.|欲穷千里目，更上一层楼。|王之涣
+Errors should never pass silently.|别让错误悄无声息地溜走。|Tim Peters
+To learn is to know what you lack.|学然后知不足。|《礼记》
+Is it not a joy to practice what you learn?|学而时习之，不亦说乎？|《论语》
+Learn from everyone you meet.|三人行，必有我师焉。|《论语》
+Know the limits of your knowledge.|知之为知之，不知为不知，是知也。|《论语》
+Learning without thought leads to confusion.|学而不思则罔，思而不学则殆。|《论语》
+Harmony allows for difference.|君子和而不同。|《论语》
+Haste defeats its own purpose.|欲速则不达。|《论语》
+Be quick to learn and willing to ask.|敏而好学，不耻下问。|《论语》
+Actions speak louder than words.|君子欲讷于言而敏于行。|《论语》
+The years flow on like this river.|逝者如斯夫，不舍昼夜。|《论语》
+A true delight to have friends from afar.|有朋自远方来，不亦乐乎？|《论语》
+The highest goodness is like water.|上善若水。|《道德经》
+To know yourself is to see clearly.|自知者明。|《道德经》
+Great things begin with small tasks.|天下大事，必作于细。|《道德经》
+The tallest tree begins as a sprout.|合抱之木，生于毫末。|《道德经》
+Those who know contentment are rich.|知足者富。|《道德经》
+A great skill may look clumsy.|大巧若拙。|《道德经》
+Keep carving, and even stone will yield.|锲而不舍，金石可镂。|《荀子》
+Learning has no finishing line.|学不可以已。|《荀子》
+Even a short road must be walked.|道虽迩，不行不至。|《荀子》
+Teaching and learning enrich each other.|教学相长。|《礼记》
+Jade needs carving to become a vessel.|玉不琢，不成器。|《礼记》
+Preparation makes the difference.|凡事预则立，不预则废。|《礼记》
+Keep striving, as the heavens move.|天行健，君子以自强不息。|《周易》
+Think twice, then act.|三思而后行。|《论语》
+A friend afar can feel close at hand.|海内存知己，天涯若比邻。|王勃
+The moon rises over the sea we share.|海上生明月，天涯共此时。|张九龄
+I lift my cup and hail the moon.|举杯邀明月。|李白
+One day I shall ride the wind and waves.|长风破浪会有时。|李白
+I was born with gifts I can put to use.|天生我材必有用。|李白
+The stars hang low over the open plain.|星垂平野阔，月涌大江流。|杜甫
+A quiet rain nourishes all things.|随风潜入夜，润物细无声。|杜甫
+At the stream’s end, I watch clouds rise.|行到水穷处，坐看云起时。|王维
+Moonlight in the pines, water on stone.|明月松间照，清泉石上流。|王维
+The river runs beyond the horizon.|江流天地外，山色有无中。|王维
+A lone sail comes from the edge of the sun.|孤帆一片日边来。|李白
+A thousand sails pass the sunken boat.|沉舟侧畔千帆过。|刘禹锡
+A village appears beyond the willows.|柳暗花明又一村。|陆游
+Books alone cannot teach it all.|纸上得来终觉浅，绝知此事要躬行。|陆游
+Fresh water keeps the pond clear.|问渠那得清如许？为有源头活水来。|朱熹
+We share the moon across a thousand miles.|但愿人长久，千里共婵娟。|苏轼
+A ridge from here, a peak from there.|横看成岭侧成峰。|苏轼
+Why not sing and walk at ease?|何妨吟啸且徐行。|苏轼
+Beyond each hill, another waits.|一山放出一山拦。|杨万里
+I search the crowd a thousand times.|众里寻他千百度。|辛弃疾
+My journey is long, and I will keep seeking.|路漫漫其修远兮，吾将上下而求索。|屈原
+Brevity is the soul of wit.|言简意赅，方显机智。|Shakespeare
+The play’s the thing.|关键就在这出戏。|Shakespeare
+To thine own self be true.|忠于你自己。|Shakespeare
+All the world’s a stage.|整个世界就是一座舞台。|Shakespeare
+What’s past is prologue.|凡是过往，皆为序章。|Shakespeare
+We are such stuff as dreams are made on.|我们与梦由同样的材料构成。|Shakespeare
+The readiness is all.|准备好就是一切。|Shakespeare
+Our doubts are traitors.|疑虑会背叛我们。|Shakespeare
+The time is out of joint.|时代脱了节。|Shakespeare
+There is a tide in the affairs of men.|人生也有潮起潮落。|Shakespeare
+I think, therefore I am.|我思故我在。|Descartes
+Knowledge is power.|知识就是力量。|Francis Bacon
+Reading maketh a full man.|阅读使人充实。|Francis Bacon
+To err is human, to forgive, divine.|犯错是人性，宽恕是神性。|Alexander Pope
+A little learning is a dangerous thing.|一知半解是一件危险的事。|Alexander Pope
+Hope springs eternal in the human breast.|希望在人心中生生不息。|Alexander Pope
+A thing of beauty is a joy for ever.|美好的事物带来长久的喜悦。|John Keats
+Beauty is truth, truth beauty.|美即真，真即美。|John Keats
+If Winter comes, can Spring be far behind?|冬天来了，春天还会远吗？|P. B. Shelley
+The Child is father of the Man.|童年塑造了成年后的我们。|Wordsworth
+To see a World in a Grain of Sand.|一沙一世界。|William Blake
+Hold Infinity in the palm of your hand.|把无限握在掌心。|William Blake
+Hope is the thing with feathers.|希望是长着羽毛的小鸟。|Emily Dickinson
+I dwell in Possibility.|我栖居于可能之中。|Emily Dickinson
+Forever is composed of nows.|永恒由无数个此刻组成。|Emily Dickinson
+I am large, I contain multitudes.|我辽阔，我包罗万象。|Walt Whitman
+The world is too much with us.|世事太过牵绊我们。|Wordsworth
+I am a part of all that I have met.|我融入了我所遇见的一切。|Tennyson
+To strive, to seek, to find, and not to yield.|奋斗，探索，发现，永不屈服。|Tennyson
+Time and tide wait for no man.|岁月不待人。|Proverb
+Once upon a midnight dreary.|在一个沉闷的午夜。|Edgar Allan Poe
+Well done is better than well said.|说得好不如做得好。|B. Franklin
+Lost time is never found again.|失去的时间再也找不回来。|B. Franklin
+Time is money.|时间就是金钱。|B. Franklin
+The sky is the daily bread of the eyes.|天空是眼睛每日的粮食。|R. W. Emerson
+Simplify, simplify.|精简，再精简。|H. D. Thoreau
+Measure twice, cut once.|量两遍，再下刀。|Proverb
+Still waters run deep.|静水流深。|Proverb
+A stitch in time saves nine.|及时缝一针，免得日后缝九针。|Proverb
+Practice makes perfect.|熟能生巧。|Proverb
+Every cloud has a silver lining.|乌云也有银边。|Proverb
+Where there’s a will, there’s a way.|有志者，事竟成。|Proverb
+Better late than never.|迟做总比不做好。|Proverb
+Many hands make light work.|众人拾柴火焰高。|Proverb
+Rome was not built in a day.|罗马不是一天建成的。|Proverb
