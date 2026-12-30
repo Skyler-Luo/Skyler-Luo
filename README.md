@@ -18,7 +18,7 @@
 
 I spend my free time gaming, reading and listening to music. If the teal twin tails didn’t give it away, I’m a **Hatsune Miku** fan.
 
-[![Computer vision, multimodal learning and dialogue generation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1800&color=159D96&width=440&height=32&lines=Computer+vision;Multimodal+learning;Empathetic+dialogue+generation)](https://www.stellarfly.cn/)
+[![Welcome to my GitHub universe!](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1800&color=159D96&width=520&height=32&lines=Welcome+to+my+GitHub+universe!;Exploring+the+frontiers+of+AI+%26+Computer+Vision.;Translating+complex+research+into+elegant+code.)](https://www.stellarfly.cn/)
 
 ## Selected projects
 
