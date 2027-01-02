@@ -1,0 +1,534 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 152" width="880" height="152" overflow="hidden">
+  <title>Rotating quotes in English and Chinese</title>
+  <style>
+    .line { font-family: Georgia, serif; font-style: italic; fill: #103953; }
+    #quotes {
+      animation: rotateQuotes 1000s steps(100, end) infinite;
+      animation-delay: random(-990s, 0s, 10s);
+    }
+    @keyframes rotateQuotes { to { transform: translateY(-15200px); } }
+    @media (prefers-reduced-motion: reduce) {
+      #quotes {
+        animation: none;
+        transform: translateY(random(-15048px, 0px, 152px));
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="45%">
+      <stop stop-color="#effcf8"/><stop offset="1" stop-color="#e4f1ff"/>
+    </linearGradient>
+    <linearGradient id="sound">
+      <stop stop-color="#088e88"/><stop offset="1" stop-color="#748cca"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="152" rx="16" fill="url(#sky)"/>
+  <g fill="#088e88">
+    <path d="M22 58Q22 30 43 26L45 33Q32 37 32 48H45V66H22Z M51 58Q51 30 72 26L74 33Q61 37 61 48H74V66H51Z"/>
+    <path d="M797 18Q798 31 810 32Q798 33 797 46Q796 33 784 32Q796 31 797 18Z"/>
+    <circle cx="837" cy="52" r="3"/><circle cx="731" cy="39" r="2"/>
+  </g>
+  <g transform="translate(714 78)" fill="url(#sound)"><rect x="0" y="-2" width="4" height="4" rx="2"/><rect x="7" y="-5" width="4" height="10" rx="2"/><rect x="14" y="-3" width="4" height="6" rx="2"/><rect x="21" y="-8" width="4" height="16" rx="2"/><rect x="28" y="-15" width="4" height="30" rx="2"/><rect x="35" y="-10" width="4" height="20" rx="2"/><rect x="42" y="-24" width="4" height="48" rx="2"/><rect x="49" y="-36" width="4" height="72" rx="2"/><rect x="56" y="-18" width="4" height="36" rx="2"/><rect x="63" y="-11" width="4" height="22" rx="2"/><rect x="70" y="-22" width="4" height="44" rx="2"/><rect x="77" y="-8" width="4" height="16" rx="2"/><rect x="84" y="-4" width="4" height="8" rx="2"/><rect x="91" y="-9" width="4" height="18" rx="2"/><rect x="98" y="-19" width="4" height="38" rx="2"/><rect x="105" y="-12" width="4" height="24" rx="2"/><rect x="112" y="-6" width="4" height="12" rx="2"/><rect x="119" y="-3" width="4" height="6" rx="2"/><rect x="126" y="-6" width="4" height="12" rx="2"/><rect x="133" y="-2" width="4" height="4" rx="2"/></g>
+  <g id="quotes" font-family="system-ui, sans-serif" fill="#335e71">
+  <g transform="translate(0 0)">
+    <text x="95" y="63" font-size="32" class="line">Keep striving, as the heavens move.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">天行健，君子以自强不息。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《周易》</text>
+  </g>
+  <g transform="translate(0 152)">
+    <text x="95" y="63" font-size="32" class="line">The highest goodness is like water.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">上善若水。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《道德经》</text>
+  </g>
+  <g transform="translate(0 304)">
+    <text x="95" y="63" font-size="32" class="line">Actions speak louder than words.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">君子欲讷于言而敏于行。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 456)">
+    <text x="95" y="63" font-size="32" class="line">Errors should never pass silently.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">别让错误悄无声息地溜走。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Tim Peters</text>
+  </g>
+  <g transform="translate(0 608)">
+    <text x="95" y="63" font-size="28" class="line">Jade needs carving to become a vessel.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">玉不琢，不成器。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《礼记》</text>
+  </g>
+  <g transform="translate(0 760)">
+    <text x="95" y="63" font-size="32" class="line">All the world’s a stage.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">整个世界就是一座舞台。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 912)">
+    <text x="95" y="63" font-size="32" class="line">Still waters run deep.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">静水流深。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 1064)">
+    <text x="95" y="63" font-size="32" class="line">I think, therefore I am.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">我思故我在。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Descartes</text>
+  </g>
+  <g transform="translate(0 1216)">
+    <text x="95" y="63" font-size="32" class="line">I search the crowd a thousand times.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">众里寻他千百度。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 辛弃疾</text>
+  </g>
+  <g transform="translate(0 1368)">
+    <text x="95" y="63" font-size="28" class="line">We share the moon across a thousand miles.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">但愿人长久，千里共婵娟。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 苏轼</text>
+  </g>
+  <g transform="translate(0 1520)">
+    <text x="95" y="63" font-size="32" class="line">To thine own self be true.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">忠于你自己。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 1672)">
+    <text x="95" y="63" font-size="32" class="line">Measure twice, cut once.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">量两遍，再下刀。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 1824)">
+    <text x="95" y="63" font-size="28" class="line">Is it not a joy to practice what you learn?</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">学而时习之，不亦说乎？</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 1976)">
+    <text x="95" y="63" font-size="32" class="line">Rome was not built in a day.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">罗马不是一天建成的。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 2128)">
+    <text x="95" y="63" font-size="32" class="line">Why not sing and walk at ease?</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">何妨吟啸且徐行。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 苏轼</text>
+  </g>
+  <g transform="translate(0 2280)">
+    <text x="95" y="63" font-size="32" class="line">I am a part of all that I have met.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">我融入了我所遇见的一切。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Tennyson</text>
+  </g>
+  <g transform="translate(0 2432)">
+    <text x="95" y="63" font-size="32" class="line">I am large, I contain multitudes.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">我辽阔，我包罗万象。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Walt Whitman</text>
+  </g>
+  <g transform="translate(0 2584)">
+    <text x="95" y="63" font-size="32" class="line">Once upon a midnight dreary.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">在一个沉闷的午夜。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Edgar Allan Poe</text>
+  </g>
+  <g transform="translate(0 2736)">
+    <text x="95" y="63" font-size="32" class="line">Beyond each hill, another waits.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">一山放出一山拦。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 杨万里</text>
+  </g>
+  <g transform="translate(0 2888)">
+    <text x="95" y="63" font-size="28" class="line">If Winter comes, can Spring be far behind?</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">冬天来了，春天还会远吗？</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— P. B. Shelley</text>
+  </g>
+  <g transform="translate(0 3040)">
+    <text x="95" y="63" font-size="28" class="line">One day I shall ride the wind and waves.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">长风破浪会有时。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 李白</text>
+  </g>
+  <g transform="translate(0 3192)">
+    <text x="95" y="63" font-size="32" class="line">To know yourself is to see clearly.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">自知者明。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《道德经》</text>
+  </g>
+  <g transform="translate(0 3344)">
+    <text x="95" y="63" font-size="28" class="line">Hold Infinity in the palm of your hand.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">把无限握在掌心。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— William Blake</text>
+  </g>
+  <g transform="translate(0 3496)">
+    <text x="95" y="63" font-size="32" class="line">Haste defeats its own purpose.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">欲速则不达。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 3648)">
+    <text x="95" y="63" font-size="32" class="line">Learn from everyone you meet.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">三人行，必有我师焉。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 3800)">
+    <text x="95" y="63" font-size="32" class="line">The years flow on like this river.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">逝者如斯夫，不舍昼夜。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 3952)">
+    <text x="95" y="63" font-size="28" class="line">A little learning is a dangerous thing.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">一知半解是一件危险的事。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Alexander Pope</text>
+  </g>
+  <g transform="translate(0 4104)">
+    <text x="95" y="63" font-size="32" class="line">To see a World in a Grain of Sand.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">一沙一世界。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— William Blake</text>
+  </g>
+  <g transform="translate(0 4256)">
+    <text x="95" y="63" font-size="32" class="line">Now is better than never.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">现在动手，胜过永远不做。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Tim Peters</text>
+  </g>
+  <g transform="translate(0 4408)">
+    <text x="95" y="63" font-size="32" class="line">Great things begin with small tasks.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">天下大事，必作于细。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《道德经》</text>
+  </g>
+  <g transform="translate(0 4560)">
+    <text x="95" y="63" font-size="32" class="line">A stitch in time saves nine.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">及时缝一针，免得日后缝九针。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 4712)">
+    <text x="95" y="63" font-size="32" class="line">The readiness is all.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">准备好就是一切。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 4864)">
+    <text x="95" y="63" font-size="32" class="line">Time and tide wait for no man.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">岁月不待人。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 5016)">
+    <text x="95" y="63" font-size="32" class="line">Every cloud has a silver lining.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">乌云也有银边。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 5168)">
+    <text x="95" y="63" font-size="32" class="line">Many hands make light work.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">众人拾柴火焰高。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 5320)">
+    <text x="95" y="63" font-size="32" class="line">What’s past is prologue.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">凡是过往，皆为序章。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 5472)">
+    <text x="95" y="63" font-size="28" class="line">Hope springs eternal in the human breast.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">希望在人心中生生不息。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Alexander Pope</text>
+  </g>
+  <g transform="translate(0 5624)">
+    <text x="95" y="63" font-size="28" class="line">We are such stuff as dreams are made on.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">我们与梦由同样的材料构成。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 5776)">
+    <text x="95" y="63" font-size="32" class="line">Climb higher to see farther.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">欲穷千里目，更上一层楼。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 王之涣</text>
+  </g>
+  <g transform="translate(0 5928)">
+    <text x="95" y="63" font-size="32" class="line">A great skill may look clumsy.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">大巧若拙。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《道德经》</text>
+  </g>
+  <g transform="translate(0 6080)">
+    <text x="95" y="63" font-size="32" class="line">The time is out of joint.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">时代脱了节。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 6232)">
+    <text x="95" y="63" font-size="32" class="line">A quiet rain nourishes all things.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">随风潜入夜，润物细无声。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 杜甫</text>
+  </g>
+  <g transform="translate(0 6384)">
+    <text x="95" y="63" font-size="32" class="line">The Child is father of the Man.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">童年塑造了成年后的我们。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Wordsworth</text>
+  </g>
+  <g transform="translate(0 6536)">
+    <text x="95" y="63" font-size="32" class="line">Our doubts are traitors.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">疑虑会背叛我们。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 6688)">
+    <text x="95" y="63" font-size="28" class="line">Keep carving, and even stone will yield.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">锲而不舍，金石可镂。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《荀子》</text>
+  </g>
+  <g transform="translate(0 6840)">
+    <text x="95" y="63" font-size="28" class="line">To strive, to seek, to find, and not to yield.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">奋斗，探索，发现，永不屈服。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Tennyson</text>
+  </g>
+  <g transform="translate(0 6992)">
+    <text x="95" y="63" font-size="32" class="line">To err is human, to forgive, divine.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">犯错是人性，宽恕是神性。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Alexander Pope</text>
+  </g>
+  <g transform="translate(0 7144)">
+    <text x="95" y="63" font-size="32" class="line">I lift my cup and hail the moon.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">举杯邀明月。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 李白</text>
+  </g>
+  <g transform="translate(0 7296)">
+    <text x="95" y="63" font-size="32" class="line">A friend afar can feel close at hand.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">海内存知己，天涯若比邻。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 王勃</text>
+  </g>
+  <g transform="translate(0 7448)">
+    <text x="95" y="63" font-size="28" class="line">Learn from the past to discover the new.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">温故而知新。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 7600)">
+    <text x="95" y="63" font-size="28" class="line">I was born with gifts I can put to use.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">天生我材必有用。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 李白</text>
+  </g>
+  <g transform="translate(0 7752)">
+    <text x="95" y="63" font-size="28" class="line">A stream grows into a sea, drop by drop.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">不积小流，无以成江海。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《荀子》</text>
+  </g>
+  <g transform="translate(0 7904)">
+    <text x="95" y="63" font-size="32" class="line">The world is too much with us.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">世事太过牵绊我们。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Wordsworth</text>
+  </g>
+  <g transform="translate(0 8056)">
+    <text x="95" y="63" font-size="32" class="line">A thousand miles begin with one step.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">千里之行，始于足下。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《道德经》</text>
+  </g>
+  <g transform="translate(0 8208)">
+    <text x="95" y="63" font-size="28" class="line">A true delight to have friends from afar.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">有朋自远方来，不亦乐乎？</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 8360)">
+    <text x="95" y="63" font-size="32" class="line">Know the limits of your knowledge.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">知之为知之，不知为不知，是知也。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 8512)">
+    <text x="95" y="63" font-size="32" class="line">The play’s the thing.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">关键就在这出戏。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 8664)">
+    <text x="95" y="63" font-size="32" class="line">Simple is better than complex.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">简单胜于复杂。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Tim Peters</text>
+  </g>
+  <g transform="translate(0 8816)">
+    <text x="95" y="63" font-size="32" class="line">I dwell in Possibility.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">我栖居于可能之中。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Emily Dickinson</text>
+  </g>
+  <g transform="translate(0 8968)">
+    <text x="95" y="63" font-size="32" class="line">Simplify, simplify.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">精简，再精简。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— H. D. Thoreau</text>
+  </g>
+  <g transform="translate(0 9120)">
+    <text x="95" y="63" font-size="32" class="line">The river runs beyond the horizon.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">江流天地外，山色有无中。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 王维</text>
+  </g>
+  <g transform="translate(0 9272)">
+    <text x="95" y="63" font-size="32" class="line">Fresh water keeps the pond clear.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">问渠那得清如许？为有源头活水来。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 朱熹</text>
+  </g>
+  <g transform="translate(0 9424)">
+    <text x="95" y="63" font-size="32" class="line">Where there’s a will, there’s a way.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">有志者，事竟成。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 9576)">
+    <text x="95" y="63" font-size="28" class="line">The sky is the daily bread of the eyes.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">天空是眼睛每日的粮食。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— R. W. Emerson</text>
+  </g>
+  <g transform="translate(0 9728)">
+    <text x="95" y="63" font-size="32" class="line">Reading maketh a full man.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">阅读使人充实。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Francis Bacon</text>
+  </g>
+  <g transform="translate(0 9880)">
+    <text x="95" y="63" font-size="28" class="line">A lone sail comes from the edge of the sun.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">孤帆一片日边来。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 李白</text>
+  </g>
+  <g transform="translate(0 10032)">
+    <text x="95" y="63" font-size="32" class="line">Brevity is the soul of wit.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">言简意赅，方显机智。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 10184)">
+    <text x="95" y="63" font-size="32" class="line">Well done is better than well said.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">说得好不如做得好。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— B. Franklin</text>
+  </g>
+  <g transform="translate(0 10336)">
+    <text x="95" y="63" font-size="32" class="line">Forever is composed of nows.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">永恒由无数个此刻组成。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Emily Dickinson</text>
+  </g>
+  <g transform="translate(0 10488)">
+    <text x="95" y="63" font-size="32" class="line">Those who know contentment are rich.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">知足者富。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《道德经》</text>
+  </g>
+  <g transform="translate(0 10640)">
+    <text x="95" y="63" font-size="32" class="line">Harmony allows for difference.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">君子和而不同。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 10792)">
+    <text x="95" y="63" font-size="32" class="line">Books alone cannot teach it all.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">纸上得来终觉浅，绝知此事要躬行。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 陆游</text>
+  </g>
+  <g transform="translate(0 10944)">
+    <text x="95" y="63" font-size="32" class="line">Knowledge is power.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">知识就是力量。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Francis Bacon</text>
+  </g>
+  <g transform="translate(0 11096)">
+    <text x="95" y="63" font-size="28" class="line">A thousand sails pass the sunken boat.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">沉舟侧畔千帆过。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 刘禹锡</text>
+  </g>
+  <g transform="translate(0 11248)">
+    <text x="95" y="63" font-size="32" class="line">A ridge from here, a peak from there.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">横看成岭侧成峰。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 苏轼</text>
+  </g>
+  <g transform="translate(0 11400)">
+    <text x="95" y="63" font-size="28" class="line">My journey is long, and I will keep seeking.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">路漫漫其修远兮，吾将上下而求索。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 屈原</text>
+  </g>
+  <g transform="translate(0 11552)">
+    <text x="95" y="63" font-size="32" class="line">Better late than never.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">迟做总比不做好。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 11704)">
+    <text x="95" y="63" font-size="32" class="line">Even a short road must be walked.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">道虽迩，不行不至。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《荀子》</text>
+  </g>
+  <g transform="translate(0 11856)">
+    <text x="95" y="63" font-size="32" class="line">Think twice, then act.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">三思而后行。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 12008)">
+    <text x="95" y="63" font-size="32" class="line">A village appears beyond the willows.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">柳暗花明又一村。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 陆游</text>
+  </g>
+  <g transform="translate(0 12160)">
+    <text x="95" y="63" font-size="32" class="line">Lost time is never found again.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">失去的时间再也找不回来。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— B. Franklin</text>
+  </g>
+  <g transform="translate(0 12312)">
+    <text x="95" y="63" font-size="28" class="line">There is a tide in the affairs of men.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">人生也有潮起潮落。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Shakespeare</text>
+  </g>
+  <g transform="translate(0 12464)">
+    <text x="95" y="63" font-size="28" class="line">The stars hang low over the open plain.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">星垂平野阔，月涌大江流。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 杜甫</text>
+  </g>
+  <g transform="translate(0 12616)">
+    <text x="95" y="63" font-size="32" class="line">Time is money.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">时间就是金钱。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— B. Franklin</text>
+  </g>
+  <g transform="translate(0 12768)">
+    <text x="95" y="63" font-size="32" class="line">Explicit is better than implicit.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">清晰明示，胜过含蓄暗示。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Tim Peters</text>
+  </g>
+  <g transform="translate(0 12920)">
+    <text x="95" y="63" font-size="32" class="line">The tallest tree begins as a sprout.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">合抱之木，生于毫末。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《道德经》</text>
+  </g>
+  <g transform="translate(0 13072)">
+    <text x="95" y="63" font-size="32" class="line">The moon rises over the sea we share.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">海上生明月，天涯共此时。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 张九龄</text>
+  </g>
+  <g transform="translate(0 13224)">
+    <text x="95" y="63" font-size="32" class="line">To learn is to know what you lack.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">学然后知不足。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《礼记》</text>
+  </g>
+  <g transform="translate(0 13376)">
+    <text x="95" y="63" font-size="32" class="line">Readability counts.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">可读性很重要。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Tim Peters</text>
+  </g>
+  <g transform="translate(0 13528)">
+    <text x="95" y="63" font-size="32" class="line">Preparation makes the difference.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">凡事预则立，不预则废。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《礼记》</text>
+  </g>
+  <g transform="translate(0 13680)">
+    <text x="95" y="63" font-size="28" class="line">Moonlight in the pines, water on stone.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">明月松间照，清泉石上流。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 王维</text>
+  </g>
+  <g transform="translate(0 13832)">
+    <text x="95" y="63" font-size="32" class="line">Beauty is truth, truth beauty.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">美即真，真即美。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— John Keats</text>
+  </g>
+  <g transform="translate(0 13984)">
+    <text x="95" y="63" font-size="32" class="line">Learning has no finishing line.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">学不可以已。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《荀子》</text>
+  </g>
+  <g transform="translate(0 14136)">
+    <text x="95" y="63" font-size="28" class="line">Learning without thought leads to confusion.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">学而不思则罔，思而不学则殆。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 14288)">
+    <text x="95" y="63" font-size="32" class="line">Be quick to learn and willing to ask.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">敏而好学，不耻下问。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《论语》</text>
+  </g>
+  <g transform="translate(0 14440)">
+    <text x="95" y="63" font-size="32" class="line">A thing of beauty is a joy for ever.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">美好的事物带来长久的喜悦。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— John Keats</text>
+  </g>
+  <g transform="translate(0 14592)">
+    <text x="95" y="63" font-size="28" class="line">At the stream’s end, I watch clouds rise.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">行到水穷处，坐看云起时。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 王维</text>
+  </g>
+  <g transform="translate(0 14744)">
+    <text x="95" y="63" font-size="32" class="line">Practice makes perfect.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">熟能生巧。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Proverb</text>
+  </g>
+  <g transform="translate(0 14896)">
+    <text x="95" y="63" font-size="28" class="line">Teaching and learning enrich each other.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">教学相长。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— 《礼记》</text>
+  </g>
+  <g transform="translate(0 15048)">
+    <text x="95" y="63" font-size="32" class="line">Hope is the thing with feathers.</text>
+    <text x="95" y="113" font-size="25" lang="zh-CN">希望是长着羽毛的小鸟。</text>
+    <text x="675" y="113" font-size="23" text-anchor="end">— Emily Dickinson</text>
+  </g>
+  </g>
+</svg>
